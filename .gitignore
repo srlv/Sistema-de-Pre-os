@@ -1,0 +1,29 @@
+# Maven
+target/
+
+# Java
+*.class
+
+# Banco de dados local
+*.db
+*.sqlite
+*.sqlite3
+
+# IntelliJ
+.idea/
+*.iml
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
