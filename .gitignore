@@ -1,13 +1,22 @@
-# Maven
+# Build outputs
 target/
+backend/target/
+frontend/dist/
+frontend/node_modules/
 
 # Java
 *.class
 
-# Banco de dados local
+# Local databases and environment
 *.db
 *.sqlite
 *.sqlite3
+.env
+.env.*
+!.env.example
+frontend/.env.local
+frontend/.env.*.local
+sqlite-export/
 
 # IntelliJ
 .idea/
